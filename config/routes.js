@@ -1,1 +1,1 @@
-export const BASE_ROUTE = 'limane.pythonanaywhereµ.com';
+export const BASE_ROUTE = 'limane.pythonanaywhere.com';
