@@ -18,6 +18,7 @@ const formatDate = (dateString) => {
  * Composant Hero. Affiche une barre de recherche, des statistiques 
  * et gère les délais de candidature.
  */
+
 function Hero() {
   const [isReservationModalOpen, setIsReservationModalOpen] = useState(false);
   const [isFilterModalOpen, setIsFilterModalOpen] = useState(false);
