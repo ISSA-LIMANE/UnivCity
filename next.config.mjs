@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    domains: ['localhost', '127.0.0.1', '192.168.43.21'], // Ajoute les hôtes d'où proviennent tes images
+    domains: ['localhost', '127.0.0.1', '192.168.43.21', 'limane.pythonanywhere.com'], // Ajoute les hôtes d'où proviennent tes images
     // Si tes images sont sur un port spécifique (comme 8000), tu dois utiliser remotePatterns
     remotePatterns: [
       {
