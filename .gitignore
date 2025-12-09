@@ -30,28 +30,7 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 
-# Vercel
-.vercel
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# OS
-Thumbs.db
-
-# Logs
-logs/
-*.log
 
 # Optional npm cache directory
 .npm
