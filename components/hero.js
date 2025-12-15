@@ -97,7 +97,7 @@ function Hero() {
       <div id='container' className="flex h-full flex-col justify-center items-center px-4 md:px-8 bg-fixed">
         <div className="w-full items-center md:w-10/12 lg:w-8/12">
           <p className="text-gray-900 mb-8 lg:mb-10 text-lg mt-28">
-            Recherchez et réservez votre chambre à la cité universitaire de Ngaoundéré en toute simplicité.
+            Réservez votre chambre à la cité universitaire de l'Université de Ngaoundéré en toute simplicité.
           </p>
 
           {/* BARRE DE RECHERCHE ET FILTRES */}

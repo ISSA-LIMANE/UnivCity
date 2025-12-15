@@ -146,7 +146,7 @@ function LoginModal({ isOpen, onClose, onLoginSuccess }) {
               {/* Champ Numéro de Téléphone */}
               <div>
                 <label htmlFor="phoneNumber" className="block text-gray-700 text-sm font-semibold mb-2">
-                  Numéro de Téléphone:
+                  Nom d'utilisateur:
                 </label>
                 <input
                   type="text"
@@ -155,7 +155,7 @@ function LoginModal({ isOpen, onClose, onLoginSuccess }) {
                   value={phoneNumber}
                   onChange={handleChange}
                   className="w-full text-gray-500 p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-300"
-                  placeholder="Ex: +237 678 90 12 34"
+                  placeholder="Ex: Limane"
                   required
                   disabled={loading}
                 />

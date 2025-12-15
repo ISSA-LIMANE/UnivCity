@@ -45,8 +45,8 @@ function Footer() {
             <h3 className="text-xl font-bold text-white mb-4">Contact</h3>
             <ul className="space-y-2 text-sm">
               <li>Adresse : Cité Universitaire de Ngaoundéré, Cameroun</li>
-              <li>Téléphone : +237 6XX XX XX XX</li>
-              <li>Email : support@cite-u.com</li>
+              <li>Téléphone : +237 695.01.11.26</li>
+              <li>Email : limaneissaoumar35@gmail.com</li>
             </ul>
           </div>
 
